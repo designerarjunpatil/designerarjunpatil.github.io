@@ -1,0 +1,225 @@
+/* Case-study pages. Loaded after style.css and built only from its colours, fonts, spacing and motion. */
+.cs-hero{padding:clamp(120px,14vw,190px) 0 var(--s1)}
+.cs-back{display:inline-flex;gap:10px;align-items:center;font-family:var(--body);font-size:13.5px;font-weight:600;color:var(--muted);margin-bottom:clamp(28px,4vw,52px);transition:color .35s var(--ease),translate .35s var(--ease)}
+.cs-back:hover{color:var(--ink);translate:-4px 0}
+.cs-title{font-family:var(--display);font-weight:700;font-size:clamp(54px,11.4vw,188px);line-height:.92;letter-spacing:-.05em;overflow:hidden;padding:.04em .04em .14em;margin:-.04em -.04em 0;overflow-wrap:anywhere}
+.cs-title__in{display:block}
+.js .cs-title__in{translate:0 112%;transition:translate 1.3s var(--ease)}
+.js .cs-title.in .cs-title__in{translate:0 0}
+.cs-hero__row{display:grid;grid-template-columns:1.5fr 1fr;gap:clamp(28px,5vw,80px);align-items:end;margin:clamp(26px,3.5vw,48px) 0 clamp(36px,5vw,72px)}
+.cs-intro{font-family:var(--display);font-weight:500;font-size:var(--t-h2);line-height:1.2;letter-spacing:-.035em;max-width:24em;text-wrap:balance}
+.cs-meta{display:grid;gap:0}
+.cs-meta div{display:flex;justify-content:space-between;gap:16px;padding:14px 0;border-top:1px solid var(--line)}
+.cs-meta div:last-child{border-bottom:1px solid var(--line)}
+.cs-meta dt{font-family:var(--body);font-size:var(--t-label);font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);padding-top:3px}
+.cs-meta dd{font-family:var(--body);font-weight:500;text-align:right}
+.cs-cover{position:relative;aspect-ratio:16/9;border-radius:34px;overflow:hidden;background:#1b1b19}
+.cs-cover img{width:100%;height:100%;object-fit:cover;scale:1.08;translate:0 var(--py,0px)}
+
+/* placeholder (clearly temporary, same dashed language as the homepage placeholders) */
+.cs-ph{width:100%;height:100%;min-height:150px;display:flex;align-items:center;justify-content:center;text-align:center;padding:24px;background:repeating-linear-gradient(135deg,rgba(20,19,15,.04) 0 12px,rgba(20,19,15,.08) 12px 24px);border:1.5px dashed rgba(20,19,15,.3);border-radius:inherit;color:var(--muted);font-family:var(--body);font-size:var(--t-label);font-weight:600;letter-spacing:.12em;text-transform:uppercase;line-height:1.6}
+.cs-cover .cs-ph{position:absolute;inset:0;background-color:#e9e3d6}
+.cs-sec .cs-ph{border-radius:22px;min-height:120px;justify-content:flex-start;text-align:left;letter-spacing:.08em}
+
+.cs-sec{padding:var(--s1) 0}
+.cs-about__grid{display:grid;grid-template-columns:1.5fr 1fr;gap:clamp(36px,6vw,110px)}
+.cs-lead{font-family:var(--display);font-weight:500;font-size:clamp(22px,2.5vw,36px);line-height:1.25;letter-spacing:-.035em;text-wrap:balance;max-width:28em}
+.cs-text{font-size:var(--t-body);color:var(--muted);max-width:40em}
+.cs-sub{margin-top:clamp(34px,4vw,56px)}
+.cs-role{list-style:none}
+.cs-role li{display:flex;gap:18px;align-items:baseline;padding:16px 0;border-top:1px solid var(--line);font-family:var(--display);font-weight:600;font-size:var(--t-h3);letter-spacing:-.03em;line-height:1.2}
+.cs-role li:last-child{border-bottom:1px solid var(--line)}
+.cs-role span{font-family:var(--body);font-size:var(--t-label);font-weight:600;letter-spacing:.14em;color:var(--coral);min-width:2em}
+
+.cs-process{padding-top:0}
+.cs-steps{display:grid;gap:clamp(36px,5vw,72px)}
+.cs-step{display:grid;grid-template-columns:90px 1fr 1.2fr;gap:clamp(18px,3vw,48px);align-items:start;border-top:1px solid var(--line);padding-top:26px}
+.cs-step--text{grid-template-columns:90px 1fr}
+.cs-step__n{font-family:var(--display);font-weight:600;font-size:clamp(34px,3.6vw,54px);line-height:1;letter-spacing:-.05em}
+.cs-step h3{font-size:var(--t-h3);letter-spacing:-.03em;margin-bottom:10px}
+.cs-step p{color:var(--muted);max-width:34em}
+
+/* final presentation (dark scene, like the homepage Toolkit / Projects) */
+.cs-final{padding-bottom:var(--s2)}
+.cs-final__t{margin-bottom:clamp(40px,6vw,88px)}
+.cs-row{margin-top:clamp(16px,2.4vw,34px)}
+.cs-row--half{display:grid;grid-template-columns:1fr 1fr;gap:clamp(16px,2.4vw,34px)}
+.cs-row--half .cs-frame{margin:0}
+.cs-row--wide{display:grid;grid-template-columns:1.7fr 1fr;gap:clamp(16px,2.4vw,34px);align-items:stretch}
+.cs-frame{position:relative;border-radius:30px;overflow:hidden;background:#1b1b19;aspect-ratio:var(--r,16/9)}
+.cs-frame--half,.cs-frame--tall{aspect-ratio:var(--r,4/5)}
+.cs-frame--wide{aspect-ratio:var(--r,4/3)}
+.cs-row--wide .cs-frame--tall{aspect-ratio:auto}
+.cs-frame img{width:100%;height:100%;object-fit:cover;display:block;transition:scale 1.4s var(--ease)}
+.cs-frame:hover img{scale:1.04}
+.cs-final .cs-ph{background:repeating-linear-gradient(135deg,rgba(255,255,255,.03) 0 12px,rgba(255,255,255,.065) 12px 24px);border-color:rgba(255,255,255,.26);color:rgba(255,255,255,.5)}
+.cs-step .cs-frame{background:#e9e3d6;aspect-ratio:4/3}
+
+/* image reveal: the frame opens from the top, the picture settles inside */
+.js [data-reveal="img"]{clip-path:inset(0 0 98% 0 round 30px);transition:clip-path 1.4s var(--ease)}
+.js [data-reveal="img"].in{clip-path:inset(0 0 0 0 round 30px)}
+.js [data-reveal="img"] img{scale:1.16;transition:scale 1.8s var(--ease)}
+.js [data-reveal="img"].in img{scale:1}
+.js .cs-cover[data-reveal="img"] img{scale:1.2}
+.js .cs-cover[data-reveal="img"].in img{scale:1.08}
+.js .cs-cover[data-reveal="img"]{clip-path:inset(0 0 98% 0 round 34px)}
+.js .cs-cover[data-reveal="img"].in{clip-path:inset(0 0 0 0 round 34px)}
+
+/* conclusion + pager */
+.cs-end{padding-bottom:var(--s2)}
+.cs-pager{display:grid;grid-template-columns:1fr 1fr;gap:clamp(16px,3vw,48px);margin-top:clamp(48px,7vw,100px)}
+.cs-pager__a{display:flex;flex-direction:column;gap:10px;padding-top:22px;border-top:1.5px solid var(--ink);transition:color .4s var(--ease)}
+.cs-pager__a span{font-family:var(--body);font-size:var(--t-label);font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.cs-pager__a b{font-family:var(--display);font-weight:700;font-size:clamp(28px,4.4vw,68px);line-height:1;letter-spacing:-.045em;transition:translate .6s var(--ease)}
+.cs-pager__a--next{text-align:right;align-items:flex-end}
+.cs-pager__a:hover{color:var(--accent)}
+.cs-pager__a:hover b{translate:6px 0}
+.cs-pager__a:not(.cs-pager__a--next):hover b{translate:-6px 0}
+.cs-all{margin-top:clamp(36px,5vw,64px);display:flex;justify-content:center}
+.cs-missing{padding:180px 0}
+.cs-footer{display:flex;justify-content:space-between;align-items:flex-end;gap:32px;flex-wrap:wrap}
+
+@media (max-width:900px){
+  .cs-hero__row,.cs-about__grid{grid-template-columns:1fr}
+  .cs-step,.cs-step--text{grid-template-columns:56px 1fr}
+  .cs-step .cs-frame{grid-column:1/-1}
+}
+@media (max-width:640px){
+  .cs-row--half,.cs-row--wide,.cs-pager{grid-template-columns:1fr}
+  .cs-row--wide .cs-frame--tall{aspect-ratio:4/5}
+  .cs-pager__a--next{text-align:left;align-items:flex-start}
+  .cs-frame,.js [data-reveal="img"]{border-radius:22px}
+  .cs-cover{border-radius:24px}
+  .cs-meta div{flex-direction:column;gap:2px}.cs-meta dd{text-align:left}
+}
+
+/* dark theme */
+[data-theme="dark"] .cs-ph{background:repeating-linear-gradient(135deg,rgba(255,255,255,.03) 0 12px,rgba(255,255,255,.065) 12px 24px);border-color:rgba(241,235,223,.25)}
+[data-theme="dark"] .cs-cover .cs-ph{background-color:#1f1d1a}
+[data-theme="dark"] .cs-step .cs-frame{background:#1f1d1a}
+[data-theme="dark"] .cs-pager__a{border-top-color:var(--ink)}
+
+@media (prefers-reduced-motion:reduce){
+  .js .cs-title__in{translate:0 0;transition:none}
+  .js [data-reveal="img"],.js [data-reveal="img"].in{clip-path:none;transition:none}
+  .js [data-reveal="img"] img{scale:1;transition:none}
+  .cs-cover img{scale:1;translate:none}
+}
+
+.cs-role .cs-role__empty{display:block;padding:16px 0;border-top:1px solid var(--line);font-family:var(--body);font-weight:400;letter-spacing:0;font-size:inherit}
+
+/* ==========================================================================
+   Layout refinement (editorial pass). Only sizes, spacing and alignment change here;
+   colours, fonts, content and animations are the ones defined above and in style.css.
+   --cs-gap is the one vertical rhythm shared by every section; --cs-label sits under each small label.
+   ========================================================================== */
+.cs-page,main#case{--cs-gap:clamp(64px,8vw,112px);--cs-label:clamp(18px,2vw,26px);--cs-col:minmax(0,1fr)}
+
+/* hero: calmer title, readable intro, aligned meta */
+.cs-hero{padding:clamp(112px,11vw,150px) 0 0}
+.cs-back{margin-bottom:clamp(26px,3vw,40px)}
+.cs-hero__n{margin-bottom:clamp(14px,1.6vw,22px)}
+.cs-title{font-size:clamp(38px,6.2vw,92px);line-height:1.02;letter-spacing:-.045em;max-width:13em;overflow-wrap:normal;text-wrap:balance;padding:.06em .04em .16em;margin:-.06em -.04em 0}
+.cs-hero__row{grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);align-items:start;gap:clamp(28px,5vw,88px);margin:clamp(20px,2.4vw,32px) 0 clamp(36px,4.5vw,64px)}
+.cs-intro{font-size:clamp(18px,1.55vw,23px);line-height:1.55;letter-spacing:-.015em;font-weight:500;max-width:30em;text-wrap:pretty}
+.cs-meta{align-self:start}
+.cs-meta div{padding:14px 0;align-items:baseline}
+.cs-meta dt{padding-top:0}
+.cs-meta dd{font-size:var(--t-small);line-height:1.4}
+.cs-cover{border-radius:28px}
+.js .cs-cover[data-reveal="img"]{clip-path:inset(0 0 98% 0 round 28px)}
+.js .cs-cover[data-reveal="img"].in{clip-path:inset(0 0 0 0 round 28px)}
+
+/* one spacing rhythm for every section */
+.cs-sec{padding:var(--cs-gap,clamp(64px,8vw,112px)) 0 0}
+.cs-process{padding-top:var(--cs-gap,clamp(64px,8vw,112px))}
+.cs-final{margin-top:var(--cs-gap,clamp(64px,8vw,112px));padding-top:clamp(64px,8vw,112px);padding-bottom:clamp(64px,8vw,112px)}
+.cs-end{padding-top:var(--cs-gap,clamp(64px,8vw,112px));padding-bottom:var(--s2)}
+.cs-sec .eyebrow,.cs-final .eyebrow{margin-bottom:var(--cs-label,clamp(18px,2vw,26px))}
+.cs-sub{margin-top:clamp(32px,3.6vw,48px)}
+.cs-sub.eyebrow{margin-bottom:var(--cs-label,clamp(18px,2vw,26px))}
+
+/* overview: comfortable reading sizes, top-aligned columns */
+.cs-about__grid{grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(36px,6vw,96px);align-items:start}
+.cs-lead{font-size:clamp(20px,1.85vw,27px);line-height:1.42;letter-spacing:-.025em;font-weight:500;max-width:27em;text-wrap:pretty}
+.cs-text{font-size:clamp(15.5px,1.1vw,17px);line-height:1.75;max-width:36em}
+.cs-role li{font-size:clamp(17px,1.4vw,20px);padding:15px 0;letter-spacing:-.02em;align-items:baseline}
+.cs-role span{min-width:2.2em;font-size:11px}
+
+/* process steps */
+.cs-steps{gap:clamp(28px,3.6vw,52px)}
+.cs-step{grid-template-columns:72px minmax(0,1fr) minmax(0,1.2fr);padding-top:24px;align-items:start}
+.cs-step--text{grid-template-columns:72px minmax(0,1fr)}
+.cs-step__n{font-size:clamp(24px,2.3vw,34px);letter-spacing:-.04em;color:var(--muted)}
+.cs-step h3{font-size:clamp(18px,1.5vw,22px);line-height:1.25;margin-bottom:10px}
+.cs-step p{font-size:clamp(15px,1.05vw,16.5px);line-height:1.7;max-width:34em}
+
+/* final presentation: smaller heading, tidier frames */
+.cs-final__t{font-size:clamp(32px,4.4vw,62px);line-height:1.04;letter-spacing:-.04em;margin-bottom:clamp(32px,4.4vw,60px)}
+.cs-row{margin-top:clamp(14px,1.8vw,24px)}
+.cs-row--half{gap:clamp(14px,1.8vw,24px)}
+.cs-row--wide{gap:clamp(14px,1.8vw,24px);grid-template-columns:minmax(0,1.7fr) minmax(0,1fr)}
+.cs-frame{border-radius:24px}
+.js [data-reveal="img"]{clip-path:inset(0 0 98% 0 round 24px)}
+.js [data-reveal="img"].in{clip-path:inset(0 0 0 0 round 24px)}
+.cs-row>.cs-frame--wide:only-child{aspect-ratio:var(--r,16/9)}
+.cs-row>.cs-frame--tall:only-child,.cs-row>.cs-frame--half:only-child{aspect-ratio:var(--r,16/9)}
+.cs-row--wide .cs-frame--wide{aspect-ratio:var(--r,4/3)}
+.cs-row--wide .cs-frame--tall{min-height:0}
+
+/* conclusion + pager */
+.cs-end .cs-lead{max-width:30em}
+.cs-pager{margin-top:clamp(44px,5.6vw,80px);gap:clamp(16px,3vw,40px)}
+.cs-pager__a{padding-top:18px;gap:8px}
+.cs-pager__a b{font-size:clamp(22px,2.6vw,38px);line-height:1.1;letter-spacing:-.035em;text-wrap:balance}
+.cs-all{margin-top:clamp(32px,4vw,52px)}
+
+@media (max-width:900px){
+  .cs-hero__row,.cs-about__grid{grid-template-columns:minmax(0,1fr)}
+  .cs-hero__row{gap:28px}
+  .cs-step,.cs-step--text{grid-template-columns:44px minmax(0,1fr);gap:16px}
+  .cs-step .cs-frame{grid-column:1/-1}
+  .cs-title{max-width:none}
+}
+@media (max-width:640px){
+  .cs-hero{padding-top:104px}
+  .cs-title{font-size:clamp(34px,10.4vw,46px)}
+  .cs-intro{font-size:17.5px;line-height:1.55}
+  .cs-cover{border-radius:20px}
+  .js .cs-cover[data-reveal="img"]{clip-path:inset(0 0 98% 0 round 20px)}
+  .js .cs-cover[data-reveal="img"].in{clip-path:inset(0 0 0 0 round 20px)}
+  .cs-frame,.js [data-reveal="img"]{border-radius:18px}
+  .cs-row--half{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+  .cs-row--wide{grid-template-columns:minmax(0,1fr)}
+  .cs-pager{grid-template-columns:minmax(0,1fr)}
+  .cs-pager__a--next{text-align:left;align-items:flex-start}
+}
+@media (prefers-reduced-motion:reduce){
+  .js [data-reveal="img"],.js [data-reveal="img"].in,.js .cs-cover[data-reveal="img"],.js .cs-cover[data-reveal="img"].in{clip-path:none}
+}
+
+/* sub-headings inside the final presentation (Logo Design, Packaging, Mockups ...), shown only when a gallery item sets group */
+.cs-group{font-family:var(--display);font-weight:600;font-size:clamp(18px,1.6vw,24px);line-height:1.2;letter-spacing:-.025em;color:#fff;margin-top:clamp(44px,5.4vw,76px);padding-top:18px;border-top:1px solid rgba(255,255,255,.16)}
+.cs-final__t+.cs-group{margin-top:0}
+
+/* cover can follow its image's own proportions (coverRatio in projects-data.js) */
+.cs-cover{aspect-ratio:var(--r,16/9)}
+/* paragraphs inside overview / objective / process */
+.cs-text+.cs-text{margin-top:1.1em}
+.cs-lead+.cs-lead{margin-top:.9em}
+.cs-prose{max-width:40em}
+.cs-prose--above{margin-bottom:clamp(32px,3.6vw,52px)}
+/* two images from different groups side by side, each under its own sub-heading */
+.cs-row--groups{margin-top:clamp(44px,5.4vw,76px);align-items:start}
+.cs-cell{min-width:0;display:flex;flex-direction:column}
+.cs-cell .cs-group{margin-top:0;margin-bottom:clamp(14px,1.8vw,24px)}
+.cs-cell .cs-frame{width:100%}
+@media (max-width:760px){
+  .cs-row--groups{grid-template-columns:minmax(0,1fr)!important;gap:clamp(36px,8vw,52px)}
+}
+
+/* three images across (layout "third"), e.g. packaging mockups of the same proportions */
+.cs-row--third{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(14px,1.8vw,24px)}
+.cs-frame--third{aspect-ratio:var(--r,4/5)}
+.cs-row>.cs-frame--third:only-child{aspect-ratio:var(--r,16/9)}
+@media (max-width:760px){.cs-row--third{grid-template-columns:minmax(0,1fr)}}
