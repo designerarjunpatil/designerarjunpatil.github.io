@@ -1,0 +1,293 @@
+<!doctype html>
+<html lang="en">
+<head>
+<!-- VERSION 2 · EXPERIMENTAL: always-play intro, cinematic welcome, animated tool icons -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arjun Gawande Patil | Graphic & Brand Designer</title>
+<meta name="description" content="Arjun Gawande Patil, Graphic & Brand Designer in Pune, India with 4+ years of experience in logos, brand identity, packaging, social media and print design. Request a quote.">
+<meta name="theme-color" content="#f3eee4">
+<link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=DM+Sans:opsz,wght@9..40,400;500;600;700&display=swap" rel="stylesheet">
+<script>document.documentElement.className+=" js";try{if(localStorage.getItem("theme")==="dark"){document.documentElement.setAttribute("data-theme","dark");}}catch(e){}</script>
+<script>try{if(sessionStorage.getItem("pt")){sessionStorage.removeItem("pt");document.documentElement.className+=" pt-cover";}}catch(e){}</script>
+<script>/* opening intro: once per browser session, never with reduced motion; failsafe removes it after 7s */
+(function(){try{var d=document.documentElement;if(window.matchMedia("(prefers-reduced-motion: reduce)").matches)return;if(d.classList.contains("pt-cover"))return;if(!(window.CSS&&CSS.supports&&(CSS.supports("mask-image","linear-gradient(#000,#000)")||CSS.supports("-webkit-mask-image","linear-gradient(#000,#000)"))))return;d.className+=" intro-show intro-hold";setTimeout(function(){d.classList.remove("intro-hold");d.classList.remove("intro-show")},7000)}catch(e){}})();</script>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/creative-works.css">
+</head>
+<body>
+<a class="skip" href="#services">Skip to services</a>
+
+<!-- Opening sequence "The Aperture" (plays once per session; see js/intro.js) -->
+<div class="opener" id="opener" role="dialog" aria-label="Welcome">
+  <div class="opener__rim" aria-hidden="true"></div>
+  <div class="opener__veil">
+    <div class="opener__stage" id="openerStage">
+      <svg class="opener__orbits" viewBox="0 0 1000 1000" aria-hidden="true" focusable="false"><circle cx="500" cy="500" r="330"/><circle cx="500" cy="500" r="470"/></svg>
+      <h2 class="opener__title" aria-label="Welcome to my world">
+        <span class="ol ol--a" aria-hidden="true"><span class="ow ow--s"><i style="--i:0">W</i><i style="--i:1">E</i><i style="--i:2">L</i><i style="--i:3">C</i><i style="--i:4">O</i><i style="--i:5">M</i><i style="--i:6">E</i></span><span class="ow ow--o"><i style="--i:7">T</i><i style="--i:8">O</i></span><span class="ow ow--o"><i style="--i:9">M</i><i style="--i:10">Y</i></span></span>
+        <span class="ol ol--b" aria-hidden="true"><span class="ow"><i style="--i:11">W</i><span class="oicon" id="openerRing"><span class="oicon__disc"><img src="assets/icons/photoshop.svg" alt="" width="96" height="96"></span><svg class="oicon__ring" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><circle class="oicon__c" cx="50" cy="50" r="48" pathLength="1"/><g class="oicon__orbit"><circle class="oicon__dot" cx="50" cy="2" r="2.4"/></g></svg><span class="oicon__ping"></span></span><i style="--i:12">R</i><i style="--i:13">L</i><i style="--i:14">D</i></span></span>
+      </h2>
+      <span class="opener__mark opener__mark--1" aria-hidden="true"></span><span class="opener__mark opener__mark--2" aria-hidden="true"></span><span class="opener__mark opener__mark--3" aria-hidden="true"></span><span class="opener__mark opener__mark--4" aria-hidden="true"></span>
+    </div>
+    <p class="opener__meta opener__meta--tl">Arjun Gawande Patil</p>
+    <p class="opener__meta opener__meta--tr">Graphic &amp; Brand Designer</p>
+    <p class="opener__meta opener__meta--bl">Pune, India &middot; 18.52&deg;N 73.86&deg;E</p>
+    <span class="opener__bar" aria-hidden="true"></span>
+    <button class="opener__skip" id="introSkip" type="button">Skip intro <span aria-hidden="true">→</span></button>
+  </div>
+</div>
+
+<!-- Floating pill navigation -->
+<header class="nav" id="nav">
+  <a class="nav__logo" href="#home" aria-label="Arjun, home">Arjun<span>.</span></a>
+  <nav class="nav__links" id="navLinks" aria-label="Main">
+    <a href="#home">Home</a>
+    <a href="#services">Services</a>
+    <a href="#process">Process</a>
+    <a href="#work">Work</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <button class="theme" id="themeToggle" type="button" role="switch" aria-checked="false" aria-label="Dark theme">
+    <span class="theme__knob" aria-hidden="true">
+      <svg class="theme__sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M18.7 5.3l-1.6 1.6M6.9 17.1l-1.6 1.6"/></svg>
+      <svg class="theme__moon" viewBox="0 0 24 24" fill="currentColor"><path d="M20.5 14.6A8.6 8.6 0 0 1 9.4 3.5a.7.7 0 0 0-.9-.9A9.9 9.9 0 1 0 21.4 15.5a.7.7 0 0 0-.9-.9z"/></svg>
+    </span>
+  </button>
+  <a class="btn btn--dark btn--sm nav__cta" href="#contact">Request a Quote</a>
+  <button class="nav__toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks"><span></span><span></span></button>
+</header>
+
+<main>
+<!-- HERO -->
+<section class="hero" id="home" data-parallax>
+  <div class="hero__stage">
+    <p class="hero__eyebrow rise" style="--d:.9s">Arjun Gawande Patil <i></i> Graphic &amp; Brand Designer</p>
+    <h1 class="hero__name" aria-label="Arjun Patil">
+      <span class="hero__word"><span style="--d:.1s">ARJUN</span></span>
+      <span class="hero__word"><span style="--d:.28s"><em>PATIL</em></span></span>
+    </h1>
+
+    <div class="hero__portrait-wrap">
+      <!-- Replace assets/portrait.webp (or .png) with a transparent cut-out of your photo -->
+      <img class="hero__portrait" src="assets/portrait.webp" alt="Portrait of Arjun Gawande Patil" onerror="this.onerror=null;this.src='assets/portrait-placeholder.svg'">
+    </div>
+
+    <!-- Four floating software icons -->
+    <div class="float float--1" data-name="Photoshop" data-speed="-0.06" style="--rot:-10deg;--d:1.1s"><img src="assets/icons/photoshop.svg" alt="Adobe Photoshop"></div>
+    <div class="float float--2" data-name="Illustrator" data-speed="0.08" style="--rot:8deg;--d:1.25s"><img src="assets/icons/illustrator.svg" alt="Adobe Illustrator"></div>
+    <div class="float float--3" data-name="Premiere Pro" data-speed="0.05" style="--rot:7deg;--d:1.4s"><img src="assets/icons/premiere.svg" alt="Adobe Premiere Pro"></div>
+    <div class="float float--4" data-name="Filmora" data-speed="-0.08" style="--rot:-8deg;--d:1.55s"><img src="assets/icons/filmora.svg" alt="Wondershare Filmora"></div>
+  </div>
+
+  <div class="hero__copy">
+    <p class="pill rise" style="--d:.7s"><span class="pill__dot"></span>Available for new projects</p>
+    <h2 class="hero__role rise" style="--d:.8s">I Create Visuals That Make Brands<br class="br-t"> <em>Stand Out.</em></h2>
+    <p class="hero__sub hero__sub--wide rise" style="--d:.9s">I'm Arjun Gawande Patil, a Graphic &amp; Brand Designer with 4+ years of experience, turning ideas<br class="br-d"> into impactful designs, memorable brand identities, and creative visual experiences.</p>
+    <p class="hero__sub hero__sub--wide rise" style="--d:.95s"><em>I believe great design is more than appearance — it's about making ideas memorable.</em></p>
+    <div class="hero__cta rise" style="--d:1s">
+      <a class="btn btn--dark btn--arrow" href="#contact">Request a Quote</a>
+      <a class="btn btn--ghost" href="#services">View Services</a>
+    </div>
+  </div>
+</section>
+
+<!-- INTRO / WHY WORK WITH ME -->
+<section class="intro" id="about">
+  <div class="wrap intro__inner">
+    <p class="eyebrow" data-reveal>Why design matters</p>
+    <p class="intro__text" data-reveal>
+      Customers form an opinion of your business <em>before</em> they speak to you.<br class="br-d"> I design brand identities, logos, and marketing visuals that make your business look<br class="br-d"> <b>professional</b>, <b>consistent</b>, and <b>easy to remember</b> wherever people meet it.
+    </p>
+    <div class="why">
+      <article class="why__item" data-reveal style="--d:0s">
+        <span class="why__n">01</span>
+        <h3>One consistent look</h3>
+        <p>Logo, social media, ads and print designed as a system, so customers recognise you at every touchpoint.</p>
+      </article>
+      <article class="why__item" data-reveal style="--d:.1s">
+        <span class="why__n">02</span>
+        <h3>Design with purpose</h3>
+        <p>Every choice serves your message and your audience. Design should communicate, not just decorate.</p>
+      </article>
+      <article class="why__item" data-reveal style="--d:.2s">
+        <span class="why__n">03</span>
+        <h3>Ready to use</h3>
+        <p>Final artwork prepared for both digital and print, with close attention to detail. Backed by 4+ years of hands-on design experience.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE & STATISTICS -->
+<section class="stats" id="stats" aria-label="Experience and statistics">
+  <div class="wrap">
+    <ul class="stats__list">
+      <li class="stat" data-reveal style="--d:0s"><b class="stat__n" data-count="4" data-suffix="+">04+</b><span class="stat__l">Years of Experience</span></li>
+      <li class="stat" data-reveal style="--d:.1s"><b class="stat__n" data-count="20" data-suffix="+">20+</b><span class="stat__l">Clients Worked With</span></li>
+      <li class="stat" data-reveal style="--d:.2s"><b class="stat__n" data-count="7" data-suffix="">07</b><span class="stat__l">Featured Brand Projects</span></li>
+    </ul>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="services" id="services">
+  <div class="wrap">
+    <p class="eyebrow" data-reveal>Services</p>
+    <h2 class="big-title" data-reveal>What I can<br>design <em>for you</em></h2>
+  </div>
+  <div class="services__stack wrap" id="servicesStack"></div>
+</section>
+
+<!-- PROCESS -->
+<section class="process" id="process">
+  <div class="wrap">
+    <div class="process__head">
+      <div>
+        <p class="eyebrow" data-reveal>How it works</p>
+        <h2 class="big-title" data-reveal>Simple to<br>work <em>with</em></h2>
+      </div>
+      <p class="process__lead" data-reveal>A clear, straightforward process, so you always know what happens next.</p>
+    </div>
+    <div class="process__grid" id="processGrid"></div>
+  </div>
+</section>
+
+<!-- PROFESSIONAL JOURNEY -->
+<section class="journey" id="journey">
+  <div class="wrap">
+    <div class="process__head">
+      <div>
+        <p class="eyebrow" data-reveal>Since 2022</p>
+        <h2 class="big-title" data-reveal>Professional<br><em>Journey</em></h2>
+      </div>
+      <p class="process__lead" data-reveal>Five chapters in graphic design, from freelancing in 2022 to the present day.</p>
+    </div>
+    <ol class="journey__list" id="journeyList"></ol>
+  </div>
+</section>
+
+<!-- VISUAL ARCHIVE / WORK -->
+<section class="archive" id="work">
+  <div class="archive__field" id="archiveField" data-parallax>
+    <h2 class="archive__bg" aria-label="Visual Archive">Visual<br><em>Archive</em></h2>
+    <!-- slots injected from js/content.js -->
+  </div>
+</section>
+
+<!-- SELECTED VIDEOS (content from js/content.js -> videos) -->
+<section class="videos" id="videos">
+  <div class="wrap">
+    <div class="videos__head">
+      <p class="eyebrow" data-reveal>Video work</p>
+      <h2 class="big-title" data-reveal>Selected<br><em>Videos</em></h2>
+    </div>
+    <div class="videos__grid" id="videosGrid"></div>
+  </div>
+</section>
+
+<div class="dark">
+<!-- TOOLKIT -->
+<section class="toolkit" id="toolkit">
+  <div class="wrap">
+    <p class="eyebrow eyebrow--light" data-reveal>Tools</p>
+    <h2 class="big-title big-title--light" data-reveal>My Creative<br><em>Toolkit</em></h2>
+    <p class="toolkit__lead" data-reveal>The software I use to deliver client work, ready for both digital and print.</p>
+    <div class="toolkit__groups" id="toolkitGrid"></div>
+  </div>
+</section>
+
+<!-- FEATURED PROJECTS -->
+<section class="projects" id="projects">
+  <div class="wrap">
+    <div class="projects__head">
+      <div>
+        <p class="eyebrow eyebrow--light" data-reveal>Selected work</p>
+        <h2 class="big-title big-title--light" data-reveal>Featured<br><em>Projects</em></h2>
+      </div>
+      <a class="btn btn--light btn--arrow" href="#contact" data-reveal>Discuss your project</a>
+    </div>
+    <div class="projects__grid" id="projectsGrid"></div>
+  </div>
+</section>
+</div>
+
+<!-- CREATIVE WORKS (directly below Featured Projects; follows the light / dark theme) -->
+<section class="creative" id="creative">
+  <div class="wrap">
+    <div class="creative__head">
+      <p class="eyebrow" data-reveal>Graphic design</p>
+      <h2 class="big-title" data-reveal>Creative<br><em>Works</em></h2>
+      <p class="creative__intro" data-reveal>These are some of my selected social media creatives, created for different brands and industries. Each design explores visual storytelling, creative layouts and engaging communication while maintaining the brand's identity and purpose.</p>
+    </div>
+    <div class="creative__groups" id="creativeGroups"></div>
+  </div>
+</section>
+</main>
+
+<!-- FOOTER / CONTACT -->
+<footer class="footer" id="contact">
+  <div class="wrap footer__top">
+    <div class="footer__pitch">
+      <p class="eyebrow" data-reveal>Contact</p>
+      <h2 class="footer__title" data-reveal>Have a project in mind? Let's create something <em>remarkable together.</em></h2>
+      <p class="footer__sub" data-reveal>Tell me about your business, your design requirements, and what you want to achieve. Let's discuss how I can help.</p>
+      <ul class="footer__links" id="footerLinks"></ul>
+    </div>
+
+    <form class="form" id="contactForm" novalidate data-reveal>
+      <h3 class="form__title">Request a quote</h3>
+      <div class="form__row">
+        <label>Your name<input type="text" name="name" autocomplete="name" required></label>
+        <label>Your email<input type="email" name="email" autocomplete="email" required></label>
+      </div>
+      <label>What do you need?
+        <select name="type" id="serviceSelect" required></select>
+      </label>
+      <label>Tell me about your project
+        <textarea name="message" rows="5" required minlength="10" placeholder="Your business, what you need designed, and any deadline you have in mind."></textarea>
+      </label>
+      <input class="hp" type="text" name="company" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn btn--dark btn--arrow" type="submit">Request a Quote</button>
+      <p class="form__status" id="formStatus" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+
+  <div class="footer__giant" aria-hidden="true"><span><b class="fg fg--1"><i style="--i:0">A</i><i style="--i:1">R</i><i style="--i:2">J</i><i style="--i:3">U</i><i style="--i:4">N</i></b> <b class="fg fg--2"><i style="--i:5">P</i><i style="--i:6">A</i><i style="--i:7">T</i><i style="--i:8">I</i><i style="--i:9">L</i></b></span></div>
+  <div class="wrap footer__bottom">
+    <span>© <span id="year"></span> Arjun Gawande Patil. All rights reserved.</span>
+    <span>Graphic &amp; Brand Designer · Pune, India</span>
+  </div>
+</footer>
+
+<!-- Scene indicator: the aperture ring fills as you move through the page -->
+<button class="aperture" id="aperture" type="button" aria-label="Back to top">
+  <svg viewBox="0 0 52 52" aria-hidden="true" focusable="false"><circle class="aperture__track" cx="26" cy="26" r="23"/><circle class="aperture__bar" id="apertureBar" cx="26" cy="26" r="23" pathLength="1"/></svg>
+  <span class="aperture__n" id="apertureN">01</span>
+  <span class="aperture__t" id="apertureT" aria-hidden="true">Opening</span>
+</button>
+<div class="cursor" id="cursor" aria-hidden="true"><span>View</span></div>
+<div class="lb" id="lightbox" role="dialog" aria-modal="true" aria-label="Image preview" hidden>
+  <button class="lb__close" id="lbClose" type="button" aria-label="Close preview">Close ✕</button>
+  <button class="lb__nav lb__nav--prev" id="lbPrev" type="button" aria-label="Previous image">←</button>
+  <figure class="lb__fig"><img id="lbImg" alt=""><figcaption id="lbCap"></figcaption></figure>
+  <button class="lb__nav lb__nav--next" id="lbNext" type="button" aria-label="Next image">→</button>
+</div>
+<div class="vmodal" id="videoModal" role="dialog" aria-modal="true" aria-label="Video player" aria-hidden="true">
+  <button class="vmodal__close" id="videoClose" type="button" aria-label="Close video">Close ✕</button>
+  <div class="vmodal__frame vmodal__frame--tall" id="videoFrame"></div>
+</div>
+
+<script src="js/content.js"></script>
+<script src="js/creative-works-data.js"></script>
+<script src="js/creative-works.js"></script>
+<script src="js/main.js"></script>
+<script src="js/theme.js"></script>
+<script src="js/motion.js"></script>
+<script src="js/intro.js"></script>
+<script src="js/transitions.js"></script>
+</body>
+</html>
